@@ -4,7 +4,7 @@ ShellDeck est un compagnon terminal et SSH natif, accéléré par le GPU, intég
 à Inklura Manage. Cette documentation s'adresse aux personnes qui l'utilisent,
 pas à celles qui le développent.
 
-![Le tableau de bord](images/dashboard.png)
+![L'interface de ShellDeck](images/layout.png)
 
 ## Par où commencer
 

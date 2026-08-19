@@ -1,17 +1,17 @@
 # Connexions SSH
 
-![La liste des hôtes](images/dashboard.png)
-
 ## D'où viennent vos hôtes
 
 ShellDeck lit **votre `~/.ssh/config`** au démarrage et affiche ces hôtes tels
 quels. Vous n'avez rien à ressaisir.
 
+![La liste des connexions](images/connexions.png)
+
 > **ShellDeck n'écrit jamais dans `~/.ssh/config`.** Les connexions que vous
 > créez dans l'application vivent dans son propre fichier. Votre configuration
-> SSH reste la vôtre, et un désinstall n'y touche pas.
+> SSH reste la vôtre, et une désinstallation n'y touche pas.
 
-Trois origines coexistent donc dans la liste :
+Trois origines coexistent dans la liste :
 
 | Origine | Créée par | Modifiable dans ShellDeck |
 |---|---|---|
@@ -21,7 +21,7 @@ Trois origines coexistent donc dans la liste :
 
 ## Ajouter une connexion
 
-**+ Ajouter une connexion** en bas du panneau. Les champs utiles :
+**+ Ajouter une connexion**, en bas du panneau. Les champs utiles :
 
 - **Alias** — le nom affiché. C'est aussi ce que vous taperez après `@` dans
   l'assistant IA.
@@ -31,13 +31,16 @@ Trois origines coexistent donc dans la liste :
 - **ProxyJump** — un rebond, sous la forme `user@bastion` ou `bastion:2222`.
   `none` désactive le rebond. Une chaîne séparée par des virgules n'utilise
   que le **premier** saut.
-- **Groupe** — regroupe les hôtes dans la liste (`Boutique` dans la capture).
+- **Groupe** — regroupe les hôtes dans la liste (« Boutique » ci-dessus).
 
 ## Se connecter
 
-- Double-clic sur un hôte, ou
-- la carte **Connexion rapide** du tableau de bord, ou
-- `Ctrl+Shift+P` puis le nom de l'hôte.
+Le tableau de bord affiche vos hôtes sous forme de cartes :
+
+![La connexion rapide](images/connexion-rapide.png)
+
+Sinon : double-clic dans la liste, ou `Ctrl+Shift+P` puis le nom de l'hôte, ou
+`Ctrl+K` pour la connexion rapide.
 
 ## Mots de passe et phrases de passe
 
@@ -48,5 +51,5 @@ Trousseau sous macOS, Gestionnaire d'identifiants sous Windows.
 Rien n'est jamais écrit en clair dans un fichier de configuration.
 
 > Sous Linux, le trousseau demande un service de secrets actif (GNOME Keyring,
-> KWallet…). S'il n'y en a pas, l'enregistrement échoue **et vous le dit** —
-> il n'y a pas de faux succès silencieux.
+> KWallet…). S'il n'y en a pas, l'enregistrement échoue **et vous le dit** — il
+> n'y a pas de faux succès silencieux.

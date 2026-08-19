@@ -1,8 +1,10 @@
 # Terminaux
 
-![Un terminal ouvert](images/terminal.png)
+`Ctrl+T` ouvre un terminal. Voici la barre d'outils, repère par repère.
 
-## Ouvrir, fermer, naviguer
+![La barre d'outils du terminal](images/terminal-barre.png)
+
+## Onglets
 
 | | |
 |---|---|
@@ -10,15 +12,17 @@
 | Fermer l'onglet | `Ctrl+W` |
 | Onglet suivant / précédent | `Ctrl+Tab` / `Ctrl+Shift+Tab` |
 
-Un terminal ouvert sur un hôte SSH garde sa session tant que l'onglet existe.
+Chaque onglet est une session à part entière. Un terminal ouvert sur un hôte
+SSH garde sa session tant que l'onglet existe.
+
 **Changer de mode ne détruit pas vos terminaux** : la surface Dev est masquée,
 pas fermée, et vos sessions continuent de tourner.
 
 ## Diviser l'écran
 
-**Split H** et **Split V** dans la barre d'outils divisent le terminal
-horizontalement ou verticalement. Chaque panneau est une session à part
-entière.
+**Split H** divise horizontalement, **Split V** verticalement. Chaque panneau
+obtenu est une session indépendante — vous pouvez surveiller un log à gauche et
+travailler à droite.
 
 ## Copier, coller, chercher
 
@@ -29,17 +33,17 @@ entière.
 | Rechercher dans la sortie | `Ctrl+F` |
 | Effacer l'écran | `Ctrl+L` |
 
-`Ctrl+C` garde son sens habituel : il interrompt la commande en cours, il ne
-copie pas. C'est pour ça que la copie utilise `Shift`.
+`Ctrl+C` garde son sens habituel : il interrompt la commande en cours. C'est
+pour cette raison que la copie utilise `Shift`.
 
 ## Taille du texte
 
-Les boutons `−` / `100%` / `+` de la barre d'outils changent la taille du
-texte **de ce terminal**. C'est indépendant de la taille de l'interface, qui
-se règle dans [Paramètres](Parametres).
+Les boutons `−` / `100%` / `+` changent la taille du texte **de ce terminal**.
+C'est indépendant de la taille de l'interface, qui se règle dans
+[Paramètres](Parametres).
 
 ## Ce qui se passe quand vous fermez un onglet
 
-Le shell reçoit un signal de fin, il a le temps d'écrire son historique et
-d'exécuter ses scripts de sortie, puis il est proprement récupéré. Rien ne
-reste en arrière-plan.
+Le shell reçoit un signal de fin, a le temps d'écrire son historique et
+d'exécuter ses scripts de sortie, puis est proprement récupéré. Rien ne reste
+en arrière-plan.
