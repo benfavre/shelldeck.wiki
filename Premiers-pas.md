@@ -23,10 +23,21 @@ compte a droit.
 
 Si vous n'avez droit qu'à un seul mode, le sélecteur n'apparaît pas du tout.
 
+Chaque mode a sa page : [Mode Utilisateur](Mode-Utilisateur),
+[Mode Support](Mode-Support). Le mode Dev est couvert par les pages
+Terminaux, Connexions SSH, Scripts et Redirections de ports.
+
 Un point qui surprend souvent : **les commandes suivent la surface, pas le
 droit**. Un compte qui a accès au mode Dev ne voit pas les commandes de
 terminal tant qu'il est en mode Utilisateur. C'est voulu — l'application ne
 propose que ce qui existe là où vous êtes.
+
+## À la première ouverture
+
+![L'assistant de bienvenue](images/onboarding.png)
+
+Un guide en quatre étapes présente les grandes fonctions. **Passer** le ferme
+définitivement ; il ne réapparaîtra pas.
 
 ## Se repérer
 

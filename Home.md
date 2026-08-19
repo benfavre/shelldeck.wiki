@@ -11,6 +11,8 @@ pas à celles qui le développent.
 | Page | Pour quoi faire |
 |---|---|
 | [Premiers pas](Premiers-pas) | Se connecter, comprendre les trois modes |
+| [Mode Utilisateur](Mode-Utilisateur) | Vos sites, vos demandes, comment en créer une |
+| [Mode Support](Mode-Support) | Le triage des tickets et des demandes |
 | [Connexions SSH](Connexions-SSH) | Vos hôtes, leurs groupes, la connexion rapide |
 | [Terminaux](Terminaux) | Onglets, division de l'écran, recherche |
 | [Scripts](Scripts) | Enregistrer et rejouer des commandes |

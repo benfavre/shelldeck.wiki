@@ -4,6 +4,8 @@
 
 **Prise en main**
 - [Premiers pas](Premiers-pas)
+- [Mode Utilisateur](Mode-Utilisateur)
+- [Mode Support](Mode-Support)
 - [Connexions SSH](Connexions-SSH)
 - [Terminaux](Terminaux)
 
