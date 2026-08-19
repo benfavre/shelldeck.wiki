@@ -1,1 +1,31 @@
-Welcome to the shelldeck wiki!
+# Documentation ShellDeck
+
+ShellDeck est un compagnon terminal et SSH natif, accéléré par le GPU, intégré
+à Inklura Manage. Cette documentation s'adresse aux personnes qui l'utilisent,
+pas à celles qui le développent.
+
+![Le tableau de bord](images/dashboard.png)
+
+## Par où commencer
+
+| Page | Pour quoi faire |
+|---|---|
+| [Premiers pas](Premiers-pas) | Se connecter, comprendre les trois modes |
+| [Connexions SSH](Connexions-SSH) | Vos hôtes, leurs groupes, la connexion rapide |
+| [Terminaux](Terminaux) | Onglets, division de l'écran, recherche |
+| [Scripts](Scripts) | Enregistrer et rejouer des commandes |
+| [Redirections de ports](Redirections-de-ports) | Accéder à un service distant depuis votre machine |
+| [Assistant IA](Assistant-IA) | Les mentions `@`, les pièces jointes `+`, les garde-fous |
+| [Paramètres](Parametres) | Thème, police, langue, sauvegarde des mots de passe |
+| [Raccourcis clavier](Raccourcis-clavier) | La liste complète |
+
+## En une phrase
+
+Vos hôtes SSH, vos terminaux, vos scripts et vos redirections de ports au même
+endroit — avec un assistant IA qui sait de quoi vous parlez parce que vous
+pouvez le lui **désigner** plutôt que le lui décrire.
+
+---
+
+> Les captures de cette documentation proviennent d'un profil de démonstration
+> entièrement fictif : hôtes, adresses, scripts et compte sont inventés.
