@@ -19,6 +19,7 @@ pas à celles qui le développent.
 | [Scripts](Scripts) | Enregistrer et rejouer des commandes |
 | [Redirections de ports](Redirections-de-ports) | Accéder à un service distant depuis votre machine |
 | [Assistant IA](Assistant-IA) | Les mentions `@`, les pièces jointes `+`, les garde-fous |
+| [Autres activités](Autres-activites) | Synchronisation, sites, récents, éditeur, liens `shelldeck://` |
 | [Paramètres](Parametres) | Thème, police, langue, sauvegarde des mots de passe |
 | [Raccourcis clavier](Raccourcis-clavier) | La liste complète |
 | [Dépannage](Depannage) | Quand quelque chose ne marche pas — et pourquoi |

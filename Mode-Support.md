@@ -18,7 +18,16 @@ longue.
 
 C'est là que se passe l'essentiel du travail.
 
-![Un fil de ticket](images/support-ticket.png)
+![Un fil de ticket](images/support-fil.png)
+
+Un fil ordinaire mélange les messages du client, les réponses de l'équipe et
+les **notes internes** — ces dernières dans un encadré distinct, visibles
+seulement côté support.
+
+Quand l'assistant IA est sollicité, sa proposition s'ajoute au fil sous forme
+de brouillon :
+
+![Un brouillon proposé par l'IA](images/support-ticket.png)
 
 Le fil mélange plusieurs natures d'événements, chacune reconnaissable :
 
@@ -56,6 +65,14 @@ la nature de ce que vous écrivez — une réponse au client ou une note interne
 ## Les demandes
 
 ![L'onglet Demandes](images/support-demandes.png)
+
+Choisissez une demande pour ouvrir son fil :
+
+![Le détail d'une demande](images/support-demande-detail.png)
+
+La barre au-dessus du fil est celle du triage : statut, priorité, attribution,
+client concerné et site. Le bouton **Résumer** demande à l'IA un résumé du fil
+— un brouillon, comme toujours, que vous êtes libre d'ignorer.
 
 Même logique que les tickets, avec ses propres filtres : **Toutes**,
 **À traiter**, **En cours**, **Résolues**. Choisissez une demande dans la liste

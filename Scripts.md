@@ -9,14 +9,17 @@ enregistrez pour la rejouer sans la retaper.
 
 Le `+` en haut de la liste ouvre le formulaire.
 
-- **Nom** et **Description** — ce qui s'affiche dans la liste.
-- **Langage** — Shell, Python, Node, PHP, MySQL, Docker, Systemd, Nginx…
-  Il détermine la coloration et la façon d'exécuter.
-- **Catégorie** — sert au filtrage (System, Database, Web, Runtime…).
-- **Corps du script** — le contenu.
+![Le formulaire de script](images/script-form.png)
 
-Le bouton **Nommer** propose un nom à partir de ce que vous avez déjà saisi.
-Voir [Assistant IA](Assistant-IA).
+Onze langages sont proposés — Shell, Python, Node, Bun, PHP, MySQL,
+PostgreSQL, Docker, Compose, Systemd, Nginx — et neuf catégories.
+
+### Le bouton Nommer
+
+Quand un moteur d'IA est configuré, un bouton **Nommer** apparaît à côté du
+champ de nom : il propose un intitulé à partir de ce que vous avez déjà saisi.
+Sans moteur configuré, le bouton n'existe pas. Voir
+[Assistant IA](Assistant-IA).
 
 ## Où s'exécute-t-il
 

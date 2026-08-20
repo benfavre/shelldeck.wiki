@@ -14,6 +14,7 @@
 - [Scripts](Scripts)
 - [Redirections de ports](Redirections-de-ports)
 - [Assistant IA](Assistant-IA)
+- [Autres activités](Autres-activites)
 
 **Réglages**
 - [Paramètres](Parametres)

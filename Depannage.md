@@ -124,6 +124,18 @@ et servez-vous des mentions `@` pour désigner précisément l'élément concern
 
 ---
 
+## Un bandeau rouge annonce une erreur d'API
+
+![Un message d'erreur de l'API](images/erreur-api.png)
+
+ShellDeck n'a pas pu joindre le portail. Le message donne la requête exacte qui
+a échoué — c'est brut, mais ça permet de distinguer une panne de réseau d'un
+problème de compte.
+
+Votre session **reste ouverte** : seule une erreur d'authentification vous
+déconnecte. Les listes se rempliront d'elles-mêmes dès que le portail
+répondra ; **Actualiser** force un nouvel essai.
+
 ## Ma session a expiré
 
 Si votre jeton n'est plus valide, ShellDeck vous déconnecte et vous ramène à
