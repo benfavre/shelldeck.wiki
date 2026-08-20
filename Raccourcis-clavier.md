@@ -18,15 +18,15 @@ Sous macOS, `Ctrl` devient `Cmd`.
 | | |
 |---|---|
 | Nouveau terminal | `Ctrl+T` |
-| Fermer l'onglet | `Ctrl+W` |
+| Fermer l’onglet | `Ctrl+W` |
 | Onglet suivant | `Ctrl+Tab` |
 | Onglet précédent | `Ctrl+Shift+Tab` |
 | Copier | `Ctrl+Shift+C` |
 | Coller | `Ctrl+Shift+V` |
 | Rechercher | `Ctrl+F` |
-| Effacer l'écran | `Ctrl+L` |
+| Effacer l’écran | `Ctrl+L` |
 
-## Compositeur de l'assistant
+## Compositeur de l’assistant
 
 | | |
 |---|---|
@@ -36,11 +36,11 @@ Sous macOS, `Ctrl` devient `Cmd`.
 
 ## Une note sur les raccourcis globaux sous Linux
 
-Les raccourcis qui doivent fonctionner **quand ShellDeck n'a pas le focus**
+Les raccourcis qui doivent fonctionner **quand ShellDeck n’a pas le focus**
 demandent, sous Wayland, un composant système récent (portail
 `GlobalShortcuts`, présent à partir de GNOME 48). Sur une session plus
-ancienne, ShellDeck vous l'explique au lieu d'échouer en silence — aucun
-réglage de l'application ne peut y remédier.
+ancienne, ShellDeck vous l’explique au lieu d’échouer en silence – aucun
+réglage de l’application ne peut y remédier.
 
 Les raccourcis listés ci-dessus fonctionnent normalement dès que la fenêtre a
-le focus. Détail et diagnostic : [Dépannage](Depannage).
+le focus. Détail et diagnostic : [Dépannage](Depannage).
