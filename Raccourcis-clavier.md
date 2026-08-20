@@ -43,4 +43,4 @@ ancienne, ShellDeck vous l'explique au lieu d'échouer en silence — aucun
 réglage de l'application ne peut y remédier.
 
 Les raccourcis listés ci-dessus fonctionnent normalement dès que la fenêtre a
-le focus.
+le focus. Détail et diagnostic : [Dépannage](Depannage).

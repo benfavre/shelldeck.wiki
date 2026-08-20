@@ -10,6 +10,7 @@ pas à celles qui le développent.
 
 | Page | Pour quoi faire |
 |---|---|
+| [Installation](Installation) | Installer ShellDeck, et comment arrivent les mises à jour |
 | [Premiers pas](Premiers-pas) | Se connecter, comprendre les trois modes |
 | [Mode Utilisateur](Mode-Utilisateur) | Vos sites, vos demandes, comment en créer une |
 | [Mode Support](Mode-Support) | Le triage des tickets et des demandes |
@@ -20,6 +21,7 @@ pas à celles qui le développent.
 | [Assistant IA](Assistant-IA) | Les mentions `@`, les pièces jointes `+`, les garde-fous |
 | [Paramètres](Parametres) | Thème, police, langue, sauvegarde des mots de passe |
 | [Raccourcis clavier](Raccourcis-clavier) | La liste complète |
+| [Dépannage](Depannage) | Quand quelque chose ne marche pas — et pourquoi |
 
 ## En une phrase
 

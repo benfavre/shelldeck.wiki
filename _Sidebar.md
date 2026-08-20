@@ -3,6 +3,7 @@
 - [Accueil](Home)
 
 **Prise en main**
+- [Installation](Installation)
 - [Premiers pas](Premiers-pas)
 - [Mode Utilisateur](Mode-Utilisateur)
 - [Mode Support](Mode-Support)
@@ -17,3 +18,6 @@
 **Réglages**
 - [Paramètres](Parametres)
 - [Raccourcis clavier](Raccourcis-clavier)
+
+**Aide**
+- [Dépannage](Depannage)

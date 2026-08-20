@@ -1,5 +1,7 @@
 # Premiers pas
 
+> Pas encore installé ? Voir [Installation](Installation).
+
 ## Un compte est nécessaire
 
 ShellDeck ne s'utilise pas hors connexion. Au premier lancement, l'écran
