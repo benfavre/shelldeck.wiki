@@ -28,8 +28,9 @@ Le champ **Cible** décide :
 | Distant | sur un hôte choisi à l'enregistrement |
 | Au choix | ShellDeck demande à chaque exécution |
 
-**Au choix** est le défaut, et c'est le bon réflexe pour un script qui touche à
-la production : vous relisez la cible juste avant de l'envoyer.
+Le formulaire propose **Local** par défaut. Pour un script qui touche à la
+production, basculez sur **Au choix** : vous relirez la cible juste avant
+chaque envoi, au lieu de la figer une fois pour toutes.
 
 ## Variables
 

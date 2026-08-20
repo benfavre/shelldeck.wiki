@@ -20,8 +20,15 @@ Le script télécharge la version correspondant à votre système et à votre
 processeur, vérifie son empreinte, puis l'installe dans **`~/.shelldeck/bin`**.
 
 > Aucun droit administrateur n'est demandé : tout se passe dans votre dossier
-> personnel. Pour désinstaller, supprimez `~/.shelldeck` et le raccourci créé
-> dans votre menu d'applications.
+> personnel.
+
+Sous Linux, le script écrit en plus un raccourci dans
+`~/.local/share/applications`. Il sert à deux choses : faire apparaître
+ShellDeck dans votre menu d'applications, et enregistrer les liens
+`shelldeck://` pour qu'ils ouvrent l'application.
+
+Pour désinstaller : supprimez `~/.shelldeck`, et sous Linux
+`~/.local/share/applications/shelldeck.desktop`.
 
 ### Si `shelldeck` n'est pas trouvé après l'installation
 
@@ -51,7 +58,9 @@ fois par heure. Quand une mise à jour est disponible, elle est téléchargée,
 son empreinte SHA-256 est vérifiée, et elle remplace l'exécutable en place.
 
 Vous pouvez couper ce comportement : **Paramètres → Général → Mise à jour
-auto**. La vérification manuelle reste possible depuis le menu **Aide**.
+auto**. Il n'existe pas de bouton « vérifier maintenant » : avec le réglage
+actif, la vérification se fait toute seule ; désactivé, elle ne se fait plus du
+tout et vous réinstallez avec la commande ci-dessus quand vous le souhaitez.
 
 ### Ce qui se passe si une mise à jour échoue
 
